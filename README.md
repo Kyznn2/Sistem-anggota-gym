@@ -2,7 +2,7 @@
 
 ### *Built for Your Next Level*
 ### [🌐 Website DULS.GYM](https://dulsgym.base44.app)
-### [🎨 UI Kit & Desain Aplikasi](src/assets/figma/dulsgym-ui-kit.svg)
+### [🎨 UI Kit & Desain Aplikasi](https://www.figma.com/design/GBkh46RW0cTUFra6uYKuiy/dulsgym?node-id=0-1&p=f&t=vuwpJHh3z4wqpy5Z-0)
 
 Aplikasi manajemen gym berbasis web yang memadukan pengelolaan anggota, paket membership, transaksi pembayaran, pencatatan kunjungan, dan laporan pendapatan dalam satu platform.
 Dibangun dengan frontend **React** dan backend **Base44**, serta integrasi **Stripe Checkout** untuk mendukung pembelian paket secara online dalam mode pengujian.
@@ -401,7 +401,7 @@ Pengembangan dapat dilakukan melalui branch terpisah agar perubahan mudah ditinj
 ---
 ## 📄 Lisensi
 
-File lisensi khusus proyek belum tersedia pada source code yang diberikan. Hak penggunaan dan distribusi mengikuti izin pemilik proyek serta lisensi masing-masing dependensi.
+Proyek ini dilisensikan di bawah MIT License: bebas digunakan, dimodifikasi, dan didistribusikan.
 
 ---
 ## 🙏 Kredit
@@ -419,9 +419,11 @@ Teknologi dan pustaka yang mendukung pengembangan DULS.GYM:
 ---
 ## 📞 Kontak
 
-- **Developer**: Tim DULS.GYM
 - **Website**: [dulsgym.base44.app](https://dulsgym.base44.app)
-<!-- Tambahkan nama anggota kelompok dan kontak jika tersedia. -->
+
+202343501647	Rizky Akbar Maulana
+202343501592	Andara Dwi Hartana
+202343501596	Abdul Rochim
 
 ---
 
