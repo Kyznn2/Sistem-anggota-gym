@@ -421,9 +421,9 @@ Teknologi dan pustaka yang mendukung pengembangan DULS.GYM:
 
 - **Website**: [dulsgym.base44.app](https://dulsgym.base44.app)
 
-202343501647	Rizky Akbar Maulana
-202343501592	Andara Dwi Hartana
-202343501596	Abdul Rochim
+(202343501647)	Rizky Akbar Maulana,
+(202343501592)	Andara Dwi Hartana,
+(202343501596)	Abdul Rochim.
 
 ---
 
